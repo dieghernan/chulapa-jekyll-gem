@@ -22,9 +22,10 @@ flowchart LR
 Select an image to open the viewer. Use the arrow keys to move between images
 and Escape to close it. Without JavaScript, each link opens the original image.
 These sample images are served by Picsum Photos and require a network connection.
+Their descriptions are in `_data/gallery_alts.yml`.
 
 {% assign gallery_images = "https://picsum.photos/seed/chulapa22a/900/600,https://picsum.photos/seed/chulapa22b/900/600" %}
-{% include_cached snippets/masonry.html external=gallery_images photoswipe=true %}
+{% include_cached snippets/masonry.html external=gallery_images image_alts=site.data.gallery_alts photoswipe=true %}
 
 Enable the viewer by passing the unquoted boolean `photoswipe=true` to
 `snippets/masonry.html` or `snippets/carousel.html`.
