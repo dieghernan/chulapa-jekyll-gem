@@ -3,7 +3,7 @@ source 'https://rubygems.org'
 gem "jekyll", "~> 4.4.1" 
 # Liquid 4 needs an explicit bigdecimal dependency with Ruby 3.4.
 gem "bigdecimal"
-gem "chulapa-jekyll", "~> 2.3.0"
+gem "chulapa-jekyll", "~> 2.4.0"
 
 
 group :jekyll_plugins do
