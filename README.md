@@ -1,6 +1,6 @@
 # Chulapa from RubyGems
 
-This repository demonstrates the **chulapa-jekyll** 2.3 gem on [GitHub Pages](https://dieghernan.github.io/chulapa-jekyll-gem/) and [Netlify](https://chulapa-jekyll-gem.netlify.app/).
+This repository demonstrates the **chulapa-jekyll** 2.4 gem on [GitHub Pages](https://dieghernan.github.io/chulapa-jekyll-gem/) and [Netlify](https://chulapa-jekyll-gem.netlify.app/).
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/b3f36500-b15d-478f-8686-3d85ff93a7bb/deploy-status)](https://app.netlify.com/sites/chulapa-jekyll-gem/deploys)
 
@@ -77,10 +77,10 @@ The site uses the installed RubyGems theme:
 theme: chulapa-jekyll
 ```
 
-The Gemfile requires Chulapa 2.3 and accepts patch updates in that series.
+The Gemfile requires Chulapa 2.4 and accepts patch updates in that series.
 
 ```ruby
-gem "chulapa-jekyll", "~> 2.3.0"
+gem "chulapa-jekyll", "~> 2.4.0"
 ```
 
 Update the installed theme with:
@@ -97,7 +97,7 @@ The Pages workflow reads Ruby 3.4 from `.ruby-version`. Set Ruby 3.4 in your
 Netlify build environment as well. Netlify should run `bundle exec jekyll build`
 and publish `_site`. Deployment settings are managed in Netlify.
 
-Review the [Chulapa changelog](https://github.com/dieghernan/chulapa/blob/main/CHANGELOG.md) when updating.
+Review the [Chulapa changelog](https://github.com/dieghernan/chulapa/blob/main/CHANGELOG.md) and the [upgrade checks](https://dieghernan.github.io/chulapa/docs/07-migration#upgrade-to-v240) when updating.
 
 ## Chulapa 2.2 examples
 
